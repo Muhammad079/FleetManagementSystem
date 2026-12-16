@@ -1,0 +1,29 @@
+{
+  "name": "bus-operations-control",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily operations, approvals, bank reconciliation and profit dashboard for a school bus operator",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "seed": "node server/seed.js",
+    "statement": "node tools/make_statement.js",
+    "dev": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "cookie-parser": "^1.4.7",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "mysql2": "^3.27.0",
+    "pdfjs-dist": "^6.5.438"
+  }
+}
